@@ -1,0 +1,33 @@
+{
+  "originHash" : "5a410fdded544961c3d2b2140c111db8c32e6b6af33118184b610303980edbcb",
+  "pins" : [
+    {
+      "identity" : "aepsdk-core-ios",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/adobe/aepsdk-core-ios.git",
+      "state" : {
+        "branch" : "ios27-spm",
+        "revision" : "837e206709a6840475b6793fbcdec2a1bb61f680"
+      }
+    },
+    {
+      "identity" : "aepsdk-rulesengine-ios",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/adobe/aepsdk-rulesengine-ios.git",
+      "state" : {
+        "branch" : "swift6-readiness",
+        "revision" : "ac843760827537449c7126820228b3c84a3f3327"
+      }
+    },
+    {
+      "identity" : "aepsdk-testutils-ios",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/adobe/aepsdk-testutils-ios.git",
+      "state" : {
+        "branch" : "ios27-spm",
+        "revision" : "a867698d43b98dbeb44da5a30cb57ce7904d2855"
+      }
+    }
+  ],
+  "version" : 3
+}

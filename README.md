@@ -1,6 +1,5 @@
 # AEPUserProfile
 
-[![Cocoapods](https://img.shields.io/github/v/release/adobe/aepsdk-userprofile-ios?label=Cocoapods&logo=apple&logoColor=white&color=orange&sort=semver)](https://cocoapods.org/pods/AEPUserProfile)
 [![SPM](https://img.shields.io/github/v/release/adobe/aepsdk-userprofile-ios?label=SPM&logo=apple&logoColor=white&color=orange&sort=semver)](https://github.com/adobe/aepsdk-userprofile-ios/releases)
 [![Build](https://github.com/adobe/aepsdk-userprofile-ios/actions/workflows/build.yml/badge.svg)](https://github.com/adobe/aepsdk-userprofile-ios/actions/workflows/build.yml)
 [![Code Coverage](https://img.shields.io/codecov/c/github/adobe/aepsdk-userprofile-ios/main.svg?label=Coverage&logo=codecov)](https://codecov.io/gh/adobe/aepsdk-userprofile-ios/branch/main)
@@ -17,25 +16,7 @@ To learn more about this extension, read [Adobe Experience Platform Profile Mobi
 
 ## Installation
 
-### [CocoaPods](https://guides.cocoapods.org/using/using-cocoapods.html)
-
-```ruby
-# Podfile
-
-use_frameworks!
-
-# for app development, include all the following pods
-target 'YOUR_TARGET_NAME' do
-    pod 'AEPCore'
-    pod 'AEPUserProfile'
-end
-
-# for extension development, include AEPCore and its dependencies
-target 'YOUR_TARGET_NAME' do
-    pod 'AEPCore'
-    pod 'AEPUserProfile'
-end
-```
+AEPUserProfile is distributed through [Swift Package Manager](https://github.com/apple/swift-package-manager) only. CocoaPods is no longer supported.
 
 ### [Swift Package Manager](https://github.com/apple/swift-package-manager)
 
@@ -70,32 +51,34 @@ make archive
 
 ## Development
 
-The first time you clone or download the project, you should run the following from the root directory to setup the environment:
+The first time you clone or download the project, download the released AEPCore XCFrameworks used by the release framework project:
 
 ~~~
-make pod-install
+make setup-deps
 ~~~
 
-Subsequently, you can make sure your environment is updated by running the following:
-
-~~~
-make pod-update
-~~~
-
-#### Open the Xcode workspace
-Open the workspace in Xcode by running the following command from the root directory of the repository:
+#### Open the Xcode project
+Open the framework project in Xcode by running the following command from the root directory of the repository:
 
 ~~~
 make open
 ~~~
 
+Tests live in a separate SPM test project (`TestApps/AEPUserProfileSPMTests`) that consumes the local package and AEPTestUtils by URL; the sample app lives in `SampleApps`. Open them with `make open-tests` and `make open-app`.
+
 #### Command line integration
 
-You can run all the test suites from command line:
+You can run the unit and functional test suites from command line:
 
 ~~~
 make test
 ~~~
+
+Other useful targets: `make unit-test-ios`, `make functional-test-ios`, `make integration-test-ios` (live rules E2E), `make archive`, `make build-sample-apps`, `make build-swift6`, `make test-swift6-consumer`, `make test-SPM-integration`, `make check-test-setup`.
+
+#### Kept until aepsdk-commons is fixed
+
+The shared `adobe/aepsdk-commons` workflows still assume CocoaPods in a few places. Until [aepsdk-commons#219](https://github.com/adobe/aepsdk-commons/pull/219) is merged and released, this repo keeps a stub `Gemfile` (only so the commons setup action can run `bundle install`) and the no-op `make ci-pod-install` / `make test-podspec` targets. They do not install or publish anything.
 
 ## Contributing
 

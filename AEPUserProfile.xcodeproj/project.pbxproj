@@ -6,251 +6,62 @@
 	objectVersion = 54;
 	objects = {
 
-/* Begin PBXAggregateTarget section */
-		BBA60C2925425EF200A85E3C /* AEPUserProfileXCFramework */ = {
-			isa = PBXAggregateTarget;
-			buildConfigurationList = BBA60C2C25425EF200A85E3C /* Build configuration list for PBXAggregateTarget "AEPUserProfileXCFramework" */;
-			buildPhases = (
-			);
-			dependencies = (
-				BBA60C2E25425EFB00A85E3C /* PBXTargetDependency */,
-			);
-			name = AEPUserProfileXCFramework;
-			productName = AEPUserProfileXCFramework;
-		};
-/* End PBXAggregateTarget section */
-
 /* Begin PBXBuildFile section */
-		1A9CDB65F63C8CE58BD9FB78 /* Pods_AEPUserProfileTests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 880DA01E182AA0F17BBF6D97 /* Pods_AEPUserProfileTests.framework */; };
-		495A01C481958FE0187655DC /* Pods_TestApp.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 5A94D8077DAEB9D366C8AA7A /* Pods_TestApp.framework */; };
-		8DE94810DDF3471FA9D27709 /* Pods_AEPUserProfile.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 51199C9CC4960EBBC7A1B45C /* Pods_AEPUserProfile.framework */; };
-		A21E6053325CBCE658841804 /* Pods_AEPUserProfileE2ETests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 1DB904454AB52BC65E46B2DF /* Pods_AEPUserProfileE2ETests.framework */; };
-		AC20B4472C6498680060E53C /* AEPUserProfile.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = BBE6C4CC2538B9220085876E /* AEPUserProfile.framework */; };
-		AC20B4482C6498680060E53C /* AEPUserProfile.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = BBE6C4CC2538B9220085876E /* AEPUserProfile.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
-		ACCC12C62C6425D900292D11 /* TestApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = ACCC12C52C6425D900292D11 /* TestApp.swift */; };
-		ACCC12C82C6425D900292D11 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = ACCC12C72C6425D900292D11 /* ContentView.swift */; };
-		ACCC12CA2C6425DA00292D11 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = ACCC12C92C6425DA00292D11 /* Assets.xcassets */; };
-		ACCC12CE2C6425DA00292D11 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = ACCC12CD2C6425DA00292D11 /* Preview Assets.xcassets */; };
-		BB0103BA253F880700B41C38 /* UserProfileTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0103B9253F880700B41C38 /* UserProfileTests.swift */; };
-		BB08376225411B6900253BE9 /* UserProfileFunctionalTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = BBE6C4DA2538B9220085876E /* UserProfileFunctionalTests.swift */; };
-		BB4CC52B253E481700A34A4E /* AEPUserProfile.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = BBE6C4CC2538B9220085876E /* AEPUserProfile.framework */; platformFilter = ios; };
+		85CAE0556E0537A459B4DCDC /* AEPRulesEngine.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 6DFBE98941336B8D2B930197 /* AEPRulesEngine.xcframework */; };
+		AC93C25EF5665DB261ED927D /* AEPCore.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 210BC7617079A4F8AB3388E8 /* AEPCore.xcframework */; };
 		BB87E3C62578022600C316E8 /* UserProfileV5Migrator.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB87E3C52578022600C316E8 /* UserProfileV5Migrator.swift */; };
 		BBE24F11253A065D00C23435 /* Event+UserProfile.swift in Sources */ = {isa = PBXBuildFile; fileRef = BBE24F10253A065D00C23435 /* Event+UserProfile.swift */; };
 		BBE6C4DD2538B9220085876E /* AEPUserProfile.h in Headers */ = {isa = PBXBuildFile; fileRef = BBE6C4CF2538B9220085876E /* AEPUserProfile.h */; settings = {ATTRIBUTES = (Public, ); }; };
 		BBE6C4EB2538B9790085876E /* UserProfileConstants.swift in Sources */ = {isa = PBXBuildFile; fileRef = BBE6C4E92538B9790085876E /* UserProfileConstants.swift */; };
 		BBE6C4EC2538B9790085876E /* UserProfile.swift in Sources */ = {isa = PBXBuildFile; fileRef = BBE6C4EA2538B9790085876E /* UserProfile.swift */; };
 		BBE6C4F92538DC740085876E /* UserProfile+PublicAPI.swift in Sources */ = {isa = PBXBuildFile; fileRef = BBE6C4F82538DC740085876E /* UserProfile+PublicAPI.swift */; };
-		BBF4E0402547C38400EEF18F /* AEPUserProfileE2ETests.swift in Sources */ = {isa = PBXBuildFile; fileRef = BBF4E03F2547C38400EEF18F /* AEPUserProfileE2ETests.swift */; };
-		BBF4E0422547C38400EEF18F /* AEPUserProfile.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = BBE6C4CC2538B9220085876E /* AEPUserProfile.framework */; platformFilter = ios; };
+		E76955BA9B8EFC79933927C4 /* AEPServices.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 4EBB2CEC6BC56BB5441BC92C /* AEPServices.xcframework */; };
 /* End PBXBuildFile section */
 
-/* Begin PBXContainerItemProxy section */
-		AC20B4492C6498680060E53C /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = BBE6C4C32538B9220085876E /* Project object */;
-			proxyType = 1;
-			remoteGlobalIDString = BBE6C4CB2538B9220085876E;
-			remoteInfo = AEPUserProfile;
-		};
-		ACCC12D22C64286400292D11 /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = BBE6C4C32538B9220085876E /* Project object */;
-			proxyType = 1;
-			remoteGlobalIDString = BBE6C4CB2538B9220085876E;
-			remoteInfo = AEPUserProfile;
-		};
-		BBA60C2D25425EFB00A85E3C /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = BBE6C4C32538B9220085876E /* Project object */;
-			proxyType = 1;
-			remoteGlobalIDString = BBE6C4CB2538B9220085876E;
-			remoteInfo = AEPUserProfile;
-		};
-		BBE6C4D72538B9220085876E /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = BBE6C4C32538B9220085876E /* Project object */;
-			proxyType = 1;
-			remoteGlobalIDString = BBE6C4CB2538B9220085876E;
-			remoteInfo = AEPUserProfile;
-		};
-		BBF4E0432547C38400EEF18F /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = BBE6C4C32538B9220085876E /* Project object */;
-			proxyType = 1;
-			remoteGlobalIDString = BBE6C4CB2538B9220085876E;
-			remoteInfo = AEPUserProfile;
-		};
-/* End PBXContainerItemProxy section */
-
-/* Begin PBXCopyFilesBuildPhase section */
-		AC20B44B2C6498680060E53C /* Embed Frameworks */ = {
-			isa = PBXCopyFilesBuildPhase;
-			buildActionMask = 2147483647;
-			dstPath = "";
-			dstSubfolderSpec = 10;
-			files = (
-				AC20B4482C6498680060E53C /* AEPUserProfile.framework in Embed Frameworks */,
-			);
-			name = "Embed Frameworks";
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		BB26BBF4253E62DE00165D73 /* Embed Frameworks */ = {
-			isa = PBXCopyFilesBuildPhase;
-			buildActionMask = 2147483647;
-			dstPath = "";
-			dstSubfolderSpec = 10;
-			files = (
-			);
-			name = "Embed Frameworks";
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		BB4CC53C253E493800A34A4E /* Embed Frameworks */ = {
-			isa = PBXCopyFilesBuildPhase;
-			buildActionMask = 2147483647;
-			dstPath = "";
-			dstSubfolderSpec = 10;
-			files = (
-			);
-			name = "Embed Frameworks";
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-/* End PBXCopyFilesBuildPhase section */
-
 /* Begin PBXFileReference section */
-		004F8F31618A42D141A58E0B /* Pods-TestApp.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-TestApp.debug.xcconfig"; path = "Target Support Files/Pods-TestApp/Pods-TestApp.debug.xcconfig"; sourceTree = "<group>"; };
-		1DB904454AB52BC65E46B2DF /* Pods_AEPUserProfileE2ETests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_AEPUserProfileE2ETests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
-		51199C9CC4960EBBC7A1B45C /* Pods_AEPUserProfile.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_AEPUserProfile.framework; sourceTree = BUILT_PRODUCTS_DIR; };
-		56C8FBDBA916D297ABB0854D /* Pods-AEPUserProfileE2ETests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-AEPUserProfileE2ETests.release.xcconfig"; path = "Target Support Files/Pods-AEPUserProfileE2ETests/Pods-AEPUserProfileE2ETests.release.xcconfig"; sourceTree = "<group>"; };
-		5A94D8077DAEB9D366C8AA7A /* Pods_TestApp.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_TestApp.framework; sourceTree = BUILT_PRODUCTS_DIR; };
-		5E32A7A035515C3A60FD3B43 /* Pods-AEPUserProfileTests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-AEPUserProfileTests.release.xcconfig"; path = "Target Support Files/Pods-AEPUserProfileTests/Pods-AEPUserProfileTests.release.xcconfig"; sourceTree = "<group>"; };
-		7FB92B09996C1AEFF69EAB9F /* Pods-AEPUserProfile.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-AEPUserProfile.release.xcconfig"; path = "Target Support Files/Pods-AEPUserProfile/Pods-AEPUserProfile.release.xcconfig"; sourceTree = "<group>"; };
-		880DA01E182AA0F17BBF6D97 /* Pods_AEPUserProfileTests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_AEPUserProfileTests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
-		A299D653378799C61789FB9E /* Pods-AEPUserProfileE2ETests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-AEPUserProfileE2ETests.debug.xcconfig"; path = "Target Support Files/Pods-AEPUserProfileE2ETests/Pods-AEPUserProfileE2ETests.debug.xcconfig"; sourceTree = "<group>"; };
-		AAE25C656E29BA9FE284DB48 /* Pods-AEPUserProfile.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-AEPUserProfile.debug.xcconfig"; path = "Target Support Files/Pods-AEPUserProfile/Pods-AEPUserProfile.debug.xcconfig"; sourceTree = "<group>"; };
-		ACCC12C32C6425D900292D11 /* TestApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TestApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		ACCC12C52C6425D900292D11 /* TestApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TestApp.swift; sourceTree = "<group>"; };
-		ACCC12C72C6425D900292D11 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
-		ACCC12C92C6425DA00292D11 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
-		ACCC12CD2C6425DA00292D11 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
-		BB0103B9253F880700B41C38 /* UserProfileTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserProfileTests.swift; sourceTree = "<group>"; };
+		210BC7617079A4F8AB3388E8 /* AEPCore.xcframework */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = wrapper.xcframework; path = .deps/AEPCore.xcframework; sourceTree = SOURCE_ROOT; };
+		4EBB2CEC6BC56BB5441BC92C /* AEPServices.xcframework */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = wrapper.xcframework; path = .deps/AEPServices.xcframework; sourceTree = SOURCE_ROOT; };
+		6DFBE98941336B8D2B930197 /* AEPRulesEngine.xcframework */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = wrapper.xcframework; path = .deps/AEPRulesEngine.xcframework; sourceTree = SOURCE_ROOT; };
 		BB87E3C52578022600C316E8 /* UserProfileV5Migrator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserProfileV5Migrator.swift; sourceTree = "<group>"; };
 		BBE24F10253A065D00C23435 /* Event+UserProfile.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Event+UserProfile.swift"; sourceTree = "<group>"; };
 		BBE6C4CC2538B9220085876E /* AEPUserProfile.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = AEPUserProfile.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		BBE6C4CF2538B9220085876E /* AEPUserProfile.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AEPUserProfile.h; sourceTree = "<group>"; };
 		BBE6C4D02538B9220085876E /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
-		BBE6C4D52538B9220085876E /* AEPUserProfileTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = AEPUserProfileTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
-		BBE6C4DA2538B9220085876E /* UserProfileFunctionalTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserProfileFunctionalTests.swift; sourceTree = "<group>"; };
-		BBE6C4DC2538B9220085876E /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		BBE6C4E92538B9790085876E /* UserProfileConstants.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = UserProfileConstants.swift; sourceTree = "<group>"; };
 		BBE6C4EA2538B9790085876E /* UserProfile.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = UserProfile.swift; sourceTree = "<group>"; };
 		BBE6C4F82538DC740085876E /* UserProfile+PublicAPI.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "UserProfile+PublicAPI.swift"; sourceTree = "<group>"; };
-		BBF4E03D2547C38400EEF18F /* AEPUserProfileE2ETests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = AEPUserProfileE2ETests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
-		BBF4E03F2547C38400EEF18F /* AEPUserProfileE2ETests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AEPUserProfileE2ETests.swift; sourceTree = "<group>"; };
-		BBF4E0412547C38400EEF18F /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
-		D5664E320C57C56BEDE9E7E7 /* Pods-TestApp.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-TestApp.release.xcconfig"; path = "Target Support Files/Pods-TestApp/Pods-TestApp.release.xcconfig"; sourceTree = "<group>"; };
-		EDFFC2783EAA63D3154D8F1F /* Pods-AEPUserProfileTests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-AEPUserProfileTests.debug.xcconfig"; path = "Target Support Files/Pods-AEPUserProfileTests/Pods-AEPUserProfileTests.debug.xcconfig"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
-		ACCC12C02C6425D900292D11 /* Frameworks */ = {
-			isa = PBXFrameworksBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-				AC20B4472C6498680060E53C /* AEPUserProfile.framework in Frameworks */,
-				495A01C481958FE0187655DC /* Pods_TestApp.framework in Frameworks */,
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
 		BBE6C4C92538B9220085876E /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				8DE94810DDF3471FA9D27709 /* Pods_AEPUserProfile.framework in Frameworks */,
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		BBE6C4D22538B9220085876E /* Frameworks */ = {
-			isa = PBXFrameworksBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-				BB4CC52B253E481700A34A4E /* AEPUserProfile.framework in Frameworks */,
-				1A9CDB65F63C8CE58BD9FB78 /* Pods_AEPUserProfileTests.framework in Frameworks */,
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		BBF4E03A2547C38400EEF18F /* Frameworks */ = {
-			isa = PBXFrameworksBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-				BBF4E0422547C38400EEF18F /* AEPUserProfile.framework in Frameworks */,
-				A21E6053325CBCE658841804 /* Pods_AEPUserProfileE2ETests.framework in Frameworks */,
+				AC93C25EF5665DB261ED927D /* AEPCore.xcframework in Frameworks */,
+				E76955BA9B8EFC79933927C4 /* AEPServices.xcframework in Frameworks */,
+				85CAE0556E0537A459B4DCDC /* AEPRulesEngine.xcframework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
-		6FFF10A43138270B6CAB1448 /* Pods */ = {
+		9B39BE6F1A01DC93213AA3D2 /* Frameworks */ = {
 			isa = PBXGroup;
 			children = (
-				AAE25C656E29BA9FE284DB48 /* Pods-AEPUserProfile.debug.xcconfig */,
-				7FB92B09996C1AEFF69EAB9F /* Pods-AEPUserProfile.release.xcconfig */,
-				A299D653378799C61789FB9E /* Pods-AEPUserProfileE2ETests.debug.xcconfig */,
-				56C8FBDBA916D297ABB0854D /* Pods-AEPUserProfileE2ETests.release.xcconfig */,
-				EDFFC2783EAA63D3154D8F1F /* Pods-AEPUserProfileTests.debug.xcconfig */,
-				5E32A7A035515C3A60FD3B43 /* Pods-AEPUserProfileTests.release.xcconfig */,
-				004F8F31618A42D141A58E0B /* Pods-TestApp.debug.xcconfig */,
-				D5664E320C57C56BEDE9E7E7 /* Pods-TestApp.release.xcconfig */,
-			);
-			path = Pods;
-			sourceTree = "<group>";
-		};
-		78E25FC59171D78CB10E566C /* Frameworks */ = {
-			isa = PBXGroup;
-			children = (
-				51199C9CC4960EBBC7A1B45C /* Pods_AEPUserProfile.framework */,
-				1DB904454AB52BC65E46B2DF /* Pods_AEPUserProfileE2ETests.framework */,
-				880DA01E182AA0F17BBF6D97 /* Pods_AEPUserProfileTests.framework */,
-				5A94D8077DAEB9D366C8AA7A /* Pods_TestApp.framework */,
+				210BC7617079A4F8AB3388E8 /* AEPCore.xcframework */,
+				4EBB2CEC6BC56BB5441BC92C /* AEPServices.xcframework */,
+				6DFBE98941336B8D2B930197 /* AEPRulesEngine.xcframework */,
 			);
 			name = Frameworks;
-			sourceTree = "<group>";
-		};
-		ACCC12C42C6425D900292D11 /* TestApp */ = {
-			isa = PBXGroup;
-			children = (
-				ACCC12C52C6425D900292D11 /* TestApp.swift */,
-				ACCC12C72C6425D900292D11 /* ContentView.swift */,
-				ACCC12C92C6425DA00292D11 /* Assets.xcassets */,
-				ACCC12CC2C6425DA00292D11 /* Preview Content */,
-			);
-			path = TestApp;
-			sourceTree = "<group>";
-		};
-		ACCC12CC2C6425DA00292D11 /* Preview Content */ = {
-			isa = PBXGroup;
-			children = (
-				ACCC12CD2C6425DA00292D11 /* Preview Assets.xcassets */,
-			);
-			path = "Preview Content";
-			sourceTree = "<group>";
-		};
-		BB0103B6253F87E400B41C38 /* FunctionalTests */ = {
-			isa = PBXGroup;
-			children = (
-				BBE6C4DA2538B9220085876E /* UserProfileFunctionalTests.swift */,
-			);
-			path = FunctionalTests;
 			sourceTree = "<group>";
 		};
 		BBE6C4C22538B9220085876E = {
 			isa = PBXGroup;
 			children = (
 				BBE6C4CE2538B9220085876E /* AEPUserProfile */,
-				ACCC12C42C6425D900292D11 /* TestApp */,
 				BBE6C4CD2538B9220085876E /* Products */,
-				6FFF10A43138270B6CAB1448 /* Pods */,
-				78E25FC59171D78CB10E566C /* Frameworks */,
+				9B39BE6F1A01DC93213AA3D2 /* Frameworks */,
 			);
 			sourceTree = "<group>";
 		};
@@ -258,9 +69,6 @@
 			isa = PBXGroup;
 			children = (
 				BBE6C4CC2538B9220085876E /* AEPUserProfile.framework */,
-				BBE6C4D52538B9220085876E /* AEPUserProfileTests.xctest */,
-				BBF4E03D2547C38400EEF18F /* AEPUserProfileE2ETests.xctest */,
-				ACCC12C32C6425D900292D11 /* TestApp.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -269,8 +77,6 @@
 			isa = PBXGroup;
 			children = (
 				BBE6C4E62538B92B0085876E /* Sources */,
-				BBE6C4E72538B9320085876E /* Tests */,
-				BBF4E03E2547C38400EEF18F /* E2ETests */,
 			);
 			path = AEPUserProfile;
 			sourceTree = "<group>";
@@ -289,25 +95,6 @@
 			path = Sources;
 			sourceTree = "<group>";
 		};
-		BBE6C4E72538B9320085876E /* Tests */ = {
-			isa = PBXGroup;
-			children = (
-				BB0103B6253F87E400B41C38 /* FunctionalTests */,
-				BB0103B9253F880700B41C38 /* UserProfileTests.swift */,
-				BBE6C4DC2538B9220085876E /* Info.plist */,
-			);
-			path = Tests;
-			sourceTree = "<group>";
-		};
-		BBF4E03E2547C38400EEF18F /* E2ETests */ = {
-			isa = PBXGroup;
-			children = (
-				BBF4E03F2547C38400EEF18F /* AEPUserProfileE2ETests.swift */,
-				BBF4E0412547C38400EEF18F /* Info.plist */,
-			);
-			path = E2ETests;
-			sourceTree = "<group>";
-		};
 /* End PBXGroup section */
 
 /* Begin PBXHeadersBuildPhase section */
@@ -322,39 +109,15 @@
 /* End PBXHeadersBuildPhase section */
 
 /* Begin PBXNativeTarget section */
-		ACCC12C22C6425D900292D11 /* TestApp */ = {
-			isa = PBXNativeTarget;
-			buildConfigurationList = ACCC12D12C6425DA00292D11 /* Build configuration list for PBXNativeTarget "TestApp" */;
-			buildPhases = (
-				7B011907DF2146BC41C542C2 /* [CP] Check Pods Manifest.lock */,
-				ACCC12BF2C6425D900292D11 /* Sources */,
-				ACCC12C02C6425D900292D11 /* Frameworks */,
-				ACCC12C12C6425D900292D11 /* Resources */,
-				D5D96342DD844FEBBABF9372 /* [CP] Embed Pods Frameworks */,
-				AC20B44B2C6498680060E53C /* Embed Frameworks */,
-			);
-			buildRules = (
-			);
-			dependencies = (
-				ACCC12D32C64286400292D11 /* PBXTargetDependency */,
-				AC20B44A2C6498680060E53C /* PBXTargetDependency */,
-			);
-			name = TestApp;
-			productName = TestApp;
-			productReference = ACCC12C32C6425D900292D11 /* TestApp.app */;
-			productType = "com.apple.product-type.application";
-		};
 		BBE6C4CB2538B9220085876E /* AEPUserProfile */ = {
 			isa = PBXNativeTarget;
 			buildConfigurationList = BBE6C4E02538B9220085876E /* Build configuration list for PBXNativeTarget "AEPUserProfile" */;
 			buildPhases = (
-				4AD3DECAC355D37DA246D52D /* [CP] Check Pods Manifest.lock */,
 				BBE6C4C72538B9220085876E /* Headers */,
 				BBE6C4C82538B9220085876E /* Sources */,
 				BBE6C4C92538B9220085876E /* Frameworks */,
 				BBE6C4CA2538B9220085876E /* Resources */,
 				BBE24F0F2539F58D00C23435 /* ShellScript */,
-				BB4CC53C253E493800A34A4E /* Embed Frameworks */,
 			);
 			buildRules = (
 			);
@@ -365,72 +128,19 @@
 			productReference = BBE6C4CC2538B9220085876E /* AEPUserProfile.framework */;
 			productType = "com.apple.product-type.framework";
 		};
-		BBE6C4D42538B9220085876E /* AEPUserProfileTests */ = {
-			isa = PBXNativeTarget;
-			buildConfigurationList = BBE6C4E32538B9220085876E /* Build configuration list for PBXNativeTarget "AEPUserProfileTests" */;
-			buildPhases = (
-				5330D3A25018009A65A836D2 /* [CP] Check Pods Manifest.lock */,
-				BBE6C4D12538B9220085876E /* Sources */,
-				BBE6C4D22538B9220085876E /* Frameworks */,
-				BBE6C4D32538B9220085876E /* Resources */,
-				BB26BBF4253E62DE00165D73 /* Embed Frameworks */,
-				0832B867776F018BF938BF40 /* [CP] Embed Pods Frameworks */,
-			);
-			buildRules = (
-			);
-			dependencies = (
-				BBE6C4D82538B9220085876E /* PBXTargetDependency */,
-			);
-			name = AEPUserProfileTests;
-			productName = AEPUserProfileTests;
-			productReference = BBE6C4D52538B9220085876E /* AEPUserProfileTests.xctest */;
-			productType = "com.apple.product-type.bundle.unit-test";
-		};
-		BBF4E03C2547C38400EEF18F /* AEPUserProfileE2ETests */ = {
-			isa = PBXNativeTarget;
-			buildConfigurationList = BBF4E0472547C38400EEF18F /* Build configuration list for PBXNativeTarget "AEPUserProfileE2ETests" */;
-			buildPhases = (
-				6B477E197BCF1BC0DD96D6C3 /* [CP] Check Pods Manifest.lock */,
-				BBF4E0392547C38400EEF18F /* Sources */,
-				BBF4E03A2547C38400EEF18F /* Frameworks */,
-				BBF4E03B2547C38400EEF18F /* Resources */,
-				AABD3C58A4C0496CF197C498 /* [CP] Embed Pods Frameworks */,
-			);
-			buildRules = (
-			);
-			dependencies = (
-				BBF4E0442547C38400EEF18F /* PBXTargetDependency */,
-			);
-			name = AEPUserProfileE2ETests;
-			productName = AEPUserProfileE2ETests;
-			productReference = BBF4E03D2547C38400EEF18F /* AEPUserProfileE2ETests.xctest */;
-			productType = "com.apple.product-type.bundle.unit-test";
-		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
 		BBE6C4C32538B9220085876E /* Project object */ = {
 			isa = PBXProject;
 			attributes = {
-				LastSwiftUpdateCheck = 1540;
-				LastUpgradeCheck = 1170;
+				LastSwiftUpdateCheck = 2700;
+				LastUpgradeCheck = 2700;
 				ORGANIZATIONNAME = "Adobe Mobile";
 				TargetAttributes = {
-					ACCC12C22C6425D900292D11 = {
-						CreatedOnToolsVersion = 15.4;
-					};
-					BBA60C2925425EF200A85E3C = {
-						CreatedOnToolsVersion = 11.7;
-					};
 					BBE6C4CB2538B9220085876E = {
 						CreatedOnToolsVersion = 11.7;
 						LastSwiftMigration = 1170;
-					};
-					BBE6C4D42538B9220085876E = {
-						CreatedOnToolsVersion = 11.7;
-					};
-					BBF4E03C2547C38400EEF18F = {
-						CreatedOnToolsVersion = 11.7;
 					};
 				};
 			};
@@ -448,39 +158,12 @@
 			projectRoot = "";
 			targets = (
 				BBE6C4CB2538B9220085876E /* AEPUserProfile */,
-				BBE6C4D42538B9220085876E /* AEPUserProfileTests */,
-				BBA60C2925425EF200A85E3C /* AEPUserProfileXCFramework */,
-				BBF4E03C2547C38400EEF18F /* AEPUserProfileE2ETests */,
-				ACCC12C22C6425D900292D11 /* TestApp */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
-		ACCC12C12C6425D900292D11 /* Resources */ = {
-			isa = PBXResourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-				ACCC12CE2C6425DA00292D11 /* Preview Assets.xcassets in Resources */,
-				ACCC12CA2C6425DA00292D11 /* Assets.xcassets in Resources */,
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
 		BBE6C4CA2538B9220085876E /* Resources */ = {
-			isa = PBXResourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		BBE6C4D32538B9220085876E /* Resources */ = {
-			isa = PBXResourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		BBF4E03B2547C38400EEF18F /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -490,128 +173,6 @@
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXShellScriptBuildPhase section */
-		0832B867776F018BF938BF40 /* [CP] Embed Pods Frameworks */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-AEPUserProfileTests/Pods-AEPUserProfileTests-frameworks-${CONFIGURATION}-input-files.xcfilelist",
-			);
-			name = "[CP] Embed Pods Frameworks";
-			outputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-AEPUserProfileTests/Pods-AEPUserProfileTests-frameworks-${CONFIGURATION}-output-files.xcfilelist",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-AEPUserProfileTests/Pods-AEPUserProfileTests-frameworks.sh\"\n";
-			showEnvVarsInLog = 0;
-		};
-		4AD3DECAC355D37DA246D52D /* [CP] Check Pods Manifest.lock */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-			);
-			inputPaths = (
-				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
-				"${PODS_ROOT}/Manifest.lock",
-			);
-			name = "[CP] Check Pods Manifest.lock";
-			outputFileListPaths = (
-			);
-			outputPaths = (
-				"$(DERIVED_FILE_DIR)/Pods-AEPUserProfile-checkManifestLockResult.txt",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
-			showEnvVarsInLog = 0;
-		};
-		5330D3A25018009A65A836D2 /* [CP] Check Pods Manifest.lock */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-			);
-			inputPaths = (
-				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
-				"${PODS_ROOT}/Manifest.lock",
-			);
-			name = "[CP] Check Pods Manifest.lock";
-			outputFileListPaths = (
-			);
-			outputPaths = (
-				"$(DERIVED_FILE_DIR)/Pods-AEPUserProfileTests-checkManifestLockResult.txt",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
-			showEnvVarsInLog = 0;
-		};
-		6B477E197BCF1BC0DD96D6C3 /* [CP] Check Pods Manifest.lock */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-			);
-			inputPaths = (
-				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
-				"${PODS_ROOT}/Manifest.lock",
-			);
-			name = "[CP] Check Pods Manifest.lock";
-			outputFileListPaths = (
-			);
-			outputPaths = (
-				"$(DERIVED_FILE_DIR)/Pods-AEPUserProfileE2ETests-checkManifestLockResult.txt",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
-			showEnvVarsInLog = 0;
-		};
-		7B011907DF2146BC41C542C2 /* [CP] Check Pods Manifest.lock */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-			);
-			inputPaths = (
-				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
-				"${PODS_ROOT}/Manifest.lock",
-			);
-			name = "[CP] Check Pods Manifest.lock";
-			outputFileListPaths = (
-			);
-			outputPaths = (
-				"$(DERIVED_FILE_DIR)/Pods-TestApp-checkManifestLockResult.txt",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
-			showEnvVarsInLog = 0;
-		};
-		AABD3C58A4C0496CF197C498 /* [CP] Embed Pods Frameworks */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-AEPUserProfileE2ETests/Pods-AEPUserProfileE2ETests-frameworks-${CONFIGURATION}-input-files.xcfilelist",
-			);
-			name = "[CP] Embed Pods Frameworks";
-			outputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-AEPUserProfileE2ETests/Pods-AEPUserProfileE2ETests-frameworks-${CONFIGURATION}-output-files.xcfilelist",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-AEPUserProfileE2ETests/Pods-AEPUserProfileE2ETests-frameworks.sh\"\n";
-			showEnvVarsInLog = 0;
-		};
 		BBE24F0F2539F58D00C23435 /* ShellScript */ = {
 			isa = PBXShellScriptBuildPhase;
 			alwaysOutOfDate = 1;
@@ -628,37 +189,11 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/zsh;
-			shellScript = "# Type a script or drag a script file from your workspace to insert its path.\ncd ${PROJECT_DIR}\nif which ./Pods/SwiftLint/swiftlint >/dev/null; then\n  ./Pods/SwiftLint/swiftlint\nelse\n  echo \"error: SwiftLint not installed, please run the pod install command from the project root directory.\"\nfi\n";
-		};
-		D5D96342DD844FEBBABF9372 /* [CP] Embed Pods Frameworks */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-TestApp/Pods-TestApp-frameworks-${CONFIGURATION}-input-files.xcfilelist",
-			);
-			name = "[CP] Embed Pods Frameworks";
-			outputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-TestApp/Pods-TestApp-frameworks-${CONFIGURATION}-output-files.xcfilelist",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-TestApp/Pods-TestApp-frameworks.sh\"\n";
-			showEnvVarsInLog = 0;
+			shellScript = "cd \"${PROJECT_DIR}\" || exit 1\nif command -v swiftlint >/dev/null 2>&1; then\n  swiftlint\nelse\n  echo \"error: SwiftLint not installed. Install SwiftLint before building.\"\n  exit 1\nfi\n";
 		};
 /* End PBXShellScriptBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
-		ACCC12BF2C6425D900292D11 /* Sources */ = {
-			isa = PBXSourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-				ACCC12C82C6425D900292D11 /* ContentView.swift in Sources */,
-				ACCC12C62C6425D900292D11 /* TestApp.swift in Sources */,
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
 		BBE6C4C82538B9220085876E /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -671,167 +206,9 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		BBE6C4D12538B9220085876E /* Sources */ = {
-			isa = PBXSourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-				BB0103BA253F880700B41C38 /* UserProfileTests.swift in Sources */,
-				BB08376225411B6900253BE9 /* UserProfileFunctionalTests.swift in Sources */,
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		BBF4E0392547C38400EEF18F /* Sources */ = {
-			isa = PBXSourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-				BBF4E0402547C38400EEF18F /* AEPUserProfileE2ETests.swift in Sources */,
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
 /* End PBXSourcesBuildPhase section */
 
-/* Begin PBXTargetDependency section */
-		AC20B44A2C6498680060E53C /* PBXTargetDependency */ = {
-			isa = PBXTargetDependency;
-			target = BBE6C4CB2538B9220085876E /* AEPUserProfile */;
-			targetProxy = AC20B4492C6498680060E53C /* PBXContainerItemProxy */;
-		};
-		ACCC12D32C64286400292D11 /* PBXTargetDependency */ = {
-			isa = PBXTargetDependency;
-			target = BBE6C4CB2538B9220085876E /* AEPUserProfile */;
-			targetProxy = ACCC12D22C64286400292D11 /* PBXContainerItemProxy */;
-		};
-		BBA60C2E25425EFB00A85E3C /* PBXTargetDependency */ = {
-			isa = PBXTargetDependency;
-			target = BBE6C4CB2538B9220085876E /* AEPUserProfile */;
-			targetProxy = BBA60C2D25425EFB00A85E3C /* PBXContainerItemProxy */;
-		};
-		BBE6C4D82538B9220085876E /* PBXTargetDependency */ = {
-			isa = PBXTargetDependency;
-			platformFilter = ios;
-			target = BBE6C4CB2538B9220085876E /* AEPUserProfile */;
-			targetProxy = BBE6C4D72538B9220085876E /* PBXContainerItemProxy */;
-		};
-		BBF4E0442547C38400EEF18F /* PBXTargetDependency */ = {
-			isa = PBXTargetDependency;
-			platformFilter = ios;
-			target = BBE6C4CB2538B9220085876E /* AEPUserProfile */;
-			targetProxy = BBF4E0432547C38400EEF18F /* PBXContainerItemProxy */;
-		};
-/* End PBXTargetDependency section */
-
 /* Begin XCBuildConfiguration section */
-		ACCC12CF2C6425DA00292D11 /* Debug */ = {
-			isa = XCBuildConfiguration;
-			baseConfigurationReference = 004F8F31618A42D141A58E0B /* Pods-TestApp.debug.xcconfig */;
-			buildSettings = {
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
-				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
-				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
-				CODE_SIGN_ENTITLEMENTS = "";
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_ASSET_PATHS = "\"TestApp/Preview Content\"";
-				ENABLE_PREVIEWS = YES;
-				ENABLE_USER_SCRIPT_SANDBOXING = NO;
-				GCC_C_LANGUAGE_STANDARD = gnu17;
-				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_KEY_CFBundleDisplayName = "UserProfile TestApp";
-				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
-				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
-				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
-				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphonesimulator*]" = YES;
-				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphoneos*]" = YES;
-				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphonesimulator*]" = YES;
-				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphoneos*]" = UIStatusBarStyleDefault;
-				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
-				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
-				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
-				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
-				MACOSX_DEPLOYMENT_TARGET = 14.5;
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.adobe.userprofile.TestApp;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				SDKROOT = auto;
-				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
-				SUPPORTS_MACCATALYST = NO;
-				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
-				SWIFT_EMIT_LOC_STRINGS = YES;
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
-				TVOS_DEPLOYMENT_TARGET = 15.0;
-			};
-			name = Debug;
-		};
-		ACCC12D02C6425DA00292D11 /* Release */ = {
-			isa = XCBuildConfiguration;
-			baseConfigurationReference = D5664E320C57C56BEDE9E7E7 /* Pods-TestApp.release.xcconfig */;
-			buildSettings = {
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
-				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
-				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
-				CODE_SIGN_ENTITLEMENTS = "";
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_ASSET_PATHS = "\"TestApp/Preview Content\"";
-				ENABLE_PREVIEWS = YES;
-				ENABLE_USER_SCRIPT_SANDBOXING = NO;
-				GCC_C_LANGUAGE_STANDARD = gnu17;
-				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_KEY_CFBundleDisplayName = "UserProfile TestApp";
-				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
-				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
-				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
-				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphonesimulator*]" = YES;
-				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphoneos*]" = YES;
-				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphonesimulator*]" = YES;
-				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphoneos*]" = UIStatusBarStyleDefault;
-				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
-				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
-				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
-				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
-				MACOSX_DEPLOYMENT_TARGET = 14.5;
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.adobe.userprofile.TestApp;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				SDKROOT = auto;
-				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
-				SUPPORTS_MACCATALYST = NO;
-				SWIFT_EMIT_LOC_STRINGS = YES;
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
-				TVOS_DEPLOYMENT_TARGET = 15.0;
-			};
-			name = Release;
-		};
-		BBA60C2A25425EF200A85E3C /* Debug */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				CODE_SIGN_STYLE = Automatic;
-				DEVELOPMENT_TEAM = FKGEE875K4;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-			};
-			name = Debug;
-		};
-		BBA60C2B25425EF200A85E3C /* Release */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				CODE_SIGN_STYLE = Automatic;
-				DEVELOPMENT_TEAM = FKGEE875K4;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-			};
-			name = Release;
-		};
 		BBE6C4DE2538B9220085876E /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
@@ -888,6 +265,7 @@
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
 				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
 				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
 				VERSIONING_SYSTEM = "apple-generic";
@@ -944,6 +322,7 @@
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
 				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
 				SWIFT_COMPILATION_MODE = wholemodule;
 				SWIFT_OPTIMIZATION_LEVEL = "-O";
 				VALIDATE_PRODUCT = YES;
@@ -954,7 +333,6 @@
 		};
 		BBE6C4E12538B9220085876E /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = AAE25C656E29BA9FE284DB48 /* Pods-AEPUserProfile.debug.xcconfig */;
 			buildSettings = {
 				BUILD_LIBRARY_FOR_DISTRIBUTION = YES;
 				CLANG_ENABLE_MODULES = YES;
@@ -973,10 +351,12 @@
 					"@executable_path/Frameworks",
 					"@loader_path/Frameworks",
 				);
+				MARKETING_VERSION = 5.0.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.adobe.aep.AEPUserProfile;
 				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
 				PROVISIONING_PROFILE_SPECIFIER = "";
-				SKIP_INSTALL = YES;
+				SKIP_INSTALL = NO;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
 				SUPPORTS_MACCATALYST = NO;
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
 				SWIFT_VERSION = "$(AEPUSERPROFILE_SWIFT_VERSION:default=5.0)";
@@ -986,7 +366,6 @@
 		};
 		BBE6C4E22538B9220085876E /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 7FB92B09996C1AEFF69EAB9F /* Pods-AEPUserProfile.release.xcconfig */;
 			buildSettings = {
 				BUILD_LIBRARY_FOR_DISTRIBUTION = YES;
 				CLANG_ENABLE_MODULES = YES;
@@ -1005,100 +384,14 @@
 					"@executable_path/Frameworks",
 					"@loader_path/Frameworks",
 				);
+				MARKETING_VERSION = 5.0.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.adobe.aep.AEPUserProfile;
 				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
 				PROVISIONING_PROFILE_SPECIFIER = "";
-				SKIP_INSTALL = YES;
+				SKIP_INSTALL = NO;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
 				SUPPORTS_MACCATALYST = NO;
 				SWIFT_VERSION = "$(AEPUSERPROFILE_SWIFT_VERSION:default=5.0)";
-				TARGETED_DEVICE_FAMILY = "1,2";
-			};
-			name = Release;
-		};
-		BBE6C4E42538B9220085876E /* Debug */ = {
-			isa = XCBuildConfiguration;
-			baseConfigurationReference = EDFFC2783EAA63D3154D8F1F /* Pods-AEPUserProfileTests.debug.xcconfig */;
-			buildSettings = {
-				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
-				CODE_SIGN_IDENTITY = "Apple Development";
-				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "Apple Development";
-				CODE_SIGN_STYLE = Automatic;
-				DEVELOPMENT_TEAM = FKGEE875K4;
-				INFOPLIST_FILE = AEPUserProfile/Tests/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/Frameworks",
-					"@loader_path/Frameworks",
-				);
-				PRODUCT_BUNDLE_IDENTIFIER = com.adobe.aep.AEPUserProfileTests;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				PROVISIONING_PROFILE_SPECIFIER = "";
-				"PROVISIONING_PROFILE_SPECIFIER[sdk=macosx*]" = "";
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
-			};
-			name = Debug;
-		};
-		BBE6C4E52538B9220085876E /* Release */ = {
-			isa = XCBuildConfiguration;
-			baseConfigurationReference = 5E32A7A035515C3A60FD3B43 /* Pods-AEPUserProfileTests.release.xcconfig */;
-			buildSettings = {
-				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
-				CODE_SIGN_IDENTITY = "Apple Development";
-				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "Apple Development";
-				CODE_SIGN_STYLE = Automatic;
-				DEVELOPMENT_TEAM = FKGEE875K4;
-				INFOPLIST_FILE = AEPUserProfile/Tests/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/Frameworks",
-					"@loader_path/Frameworks",
-				);
-				PRODUCT_BUNDLE_IDENTIFIER = com.adobe.aep.AEPUserProfileTests;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				PROVISIONING_PROFILE_SPECIFIER = "";
-				"PROVISIONING_PROFILE_SPECIFIER[sdk=macosx*]" = "";
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
-			};
-			name = Release;
-		};
-		BBF4E0452547C38400EEF18F /* Debug */ = {
-			isa = XCBuildConfiguration;
-			baseConfigurationReference = A299D653378799C61789FB9E /* Pods-AEPUserProfileE2ETests.debug.xcconfig */;
-			buildSettings = {
-				CODE_SIGN_STYLE = Automatic;
-				INFOPLIST_FILE = AEPUserProfile/E2ETests/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/Frameworks",
-					"@loader_path/Frameworks",
-				);
-				PRODUCT_BUNDLE_IDENTIFIER = com.adobe.aep.AEPUserProfileE2ETests;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
-			};
-			name = Debug;
-		};
-		BBF4E0462547C38400EEF18F /* Release */ = {
-			isa = XCBuildConfiguration;
-			baseConfigurationReference = 56C8FBDBA916D297ABB0854D /* Pods-AEPUserProfileE2ETests.release.xcconfig */;
-			buildSettings = {
-				CODE_SIGN_STYLE = Automatic;
-				INFOPLIST_FILE = AEPUserProfile/E2ETests/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/Frameworks",
-					"@loader_path/Frameworks",
-				);
-				PRODUCT_BUNDLE_IDENTIFIER = com.adobe.aep.AEPUserProfileE2ETests;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = Release;
@@ -1106,24 +399,6 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		ACCC12D12C6425DA00292D11 /* Build configuration list for PBXNativeTarget "TestApp" */ = {
-			isa = XCConfigurationList;
-			buildConfigurations = (
-				ACCC12CF2C6425DA00292D11 /* Debug */,
-				ACCC12D02C6425DA00292D11 /* Release */,
-			);
-			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
-		};
-		BBA60C2C25425EF200A85E3C /* Build configuration list for PBXAggregateTarget "AEPUserProfileXCFramework" */ = {
-			isa = XCConfigurationList;
-			buildConfigurations = (
-				BBA60C2A25425EF200A85E3C /* Debug */,
-				BBA60C2B25425EF200A85E3C /* Release */,
-			);
-			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
-		};
 		BBE6C4C62538B9220085876E /* Build configuration list for PBXProject "AEPUserProfile" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
@@ -1138,24 +413,6 @@
 			buildConfigurations = (
 				BBE6C4E12538B9220085876E /* Debug */,
 				BBE6C4E22538B9220085876E /* Release */,
-			);
-			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
-		};
-		BBE6C4E32538B9220085876E /* Build configuration list for PBXNativeTarget "AEPUserProfileTests" */ = {
-			isa = XCConfigurationList;
-			buildConfigurations = (
-				BBE6C4E42538B9220085876E /* Debug */,
-				BBE6C4E52538B9220085876E /* Release */,
-			);
-			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
-		};
-		BBF4E0472547C38400EEF18F /* Build configuration list for PBXNativeTarget "AEPUserProfileE2ETests" */ = {
-			isa = XCConfigurationList;
-			buildConfigurations = (
-				BBF4E0452547C38400EEF18F /* Debug */,
-				BBF4E0462547C38400EEF18F /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
