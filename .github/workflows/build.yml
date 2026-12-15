@@ -27,11 +27,14 @@ jobs:
     - name: Install swiftformat
       run: brew install swiftformat
 
-    - name: pod install
-      run: make pod-install
-       
+    - name: Install SwiftLint
+      run: brew list swiftlint || brew install swiftlint
+
     - name: Linting
       run: make lint; make check-format
+
+    - name: Test setup guard
+      run: make check-test-setup
 
     - name: Preboot iOS simulator
       run: |
@@ -42,8 +45,12 @@ jobs:
     - name: Run tests
       run: make test
 
+    - name: Export SDK coverage
+      run: make coverage-lcov
+
     - name: Upload Code Coverage 
       uses: codecov/codecov-action@v4
       with:
         verbose: true
         name: aep-user-profile-ios
+        files: ./build/coverage/AEPUserProfile.lcov
