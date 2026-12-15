@@ -113,6 +113,11 @@ jobs:
     steps:
       - checkout
 
+      # the framework target runs a SwiftLint build phase
+      - run:
+          name: Install SwiftLint
+          command: brew list swiftlint || brew install swiftlint
+
       # verify the release XCFramework builds against the downloaded core XCFrameworks
       - run:
           name: Build XCFramework
@@ -145,6 +150,11 @@ jobs:
 
     steps:
       - checkout
+
+      # the framework target runs a SwiftLint build phase
+      - run:
+          name: Install SwiftLint
+          command: brew list swiftlint || brew install swiftlint
 
       - run:
           name: Build AEPUserProfile in Swift 6 language mode (dependencies keep their modes)
